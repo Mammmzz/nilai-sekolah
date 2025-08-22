@@ -112,17 +112,17 @@ Setelah menjalankan seeder, gunakan akun berikut untuk testing:
 
 ### Admin
 - **Email**: `admin@sekolah.com`
-- **Password**: `admin123`
+- **Password**: `password`
 - **Akses**: Kelola semua data (Siswa, Guru, Mapel, Nilai)
 
 ### Guru
-- **Email**: `guru@sekolah.com`
-- **Password**: `guru123`
+- **Email**: `budi@sekolah.com`
+- **Password**: `password`
 - **Akses**: Input dan lihat nilai untuk mapel yang diajar
 
 ### Siswa
 - **Email**: `siswa@sekolah.com`
-- **Password**: `siswa123`
+- **Password**: `password`
 - **Akses**: Lihat nilai pribadi
 
 ---
